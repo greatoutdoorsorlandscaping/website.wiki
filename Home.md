@@ -12,3 +12,4 @@ V2 -
 * Brandon SEOs 
 * Jira? or google doc for notes and new user needs? 
 * Claude create guide for how to use git hub and vercel 
+* How to un-nest files in main website for smooth updates
